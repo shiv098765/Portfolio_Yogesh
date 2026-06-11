@@ -1,0 +1,287 @@
+.resume-section {
+  padding: 6rem 2rem;
+  background: transparent;
+}
+
+.resume-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.resume-header-content {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(97, 218, 251, 0.1);
+  border: 2px solid rgba(97, 218, 251, 0.3);
+  padding: 0.5rem 1.25rem;
+  border-radius: 25px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #61DAFB;
+  margin-bottom: 1.5rem;
+}
+
+.section-title {
+  font-size: 3rem;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 1rem;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  font-size: 1.125rem;
+  color: #8892B0;
+  text-align: center;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.resume-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+
+.resume-column h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #FFFFFF;
+  padding-bottom: 0.5rem;
+  border-bottom: 3px solid #61DAFB;
+}
+
+.education-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.education-item {
+  padding: 1.5rem;
+  border-radius: 16px;
+  position: relative;
+  overflow: hidden;
+}
+
+.education-item::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(97, 218, 251, 0.1), rgba(79, 195, 247, 0.1));
+  z-index: 0;
+}
+
+.education-item h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem;
+  color: #FFFFFF;
+  position: relative;
+  z-index: 1;
+}
+
+.institution {
+  color: #61DAFB;
+  font-weight: 500;
+  margin: 0 0 0.25rem;
+  position: relative;
+  z-index: 1;
+}
+
+.period {
+  color: #8892B0;
+  font-size: 0.9rem;
+  margin: 0 0 0.75rem;
+  position: relative;
+  z-index: 1;
+}
+
+.description {
+  color: #8892B0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.certifications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.certification-item {
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+  color: #FFFFFF;
+  font-weight: 500;
+  border-left: 4px solid #61DAFB;
+  transition: transform 0.3s ease;
+  position: relative;
+  z-index: 1;
+}
+
+.certification-item::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(97, 218, 251, 0.1), rgba(79, 195, 247, 0.1));
+  z-index: -1;
+}
+
+.certification-item:hover {
+  transform: translateX(5px);
+}
+
+.download-btn {
+  background: linear-gradient(135deg, #61DAFB, #4FC3F7);
+  color: #0A192F;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: fit-content;
+  margin-top: 2rem;
+}
+
+.download-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(97, 218, 251, 0.3);
+}
+
+.download-btn span {
+  font-size: 1.25rem;
+}
+
+@media (max-width: 1024px) {
+  .resume-section {
+    padding: 5rem 2rem;
+  }
+
+  .resume-grid {
+    gap: 2rem;
+  }
+
+  .section-title {
+    font-size: 2.5rem;
+  }
+
+  .resume-column h3 {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .resume-section {
+    padding: 4rem 1.5rem;
+  }
+
+  .resume-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  .resume-column h3 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+  }
+
+  .education-item {
+    padding: 1.25rem;
+  }
+
+  .education-item h4 {
+    font-size: 1rem;
+  }
+
+  .description {
+    font-size: 0.9rem;
+  }
+
+  .download-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 0.875rem 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .resume-section {
+    padding: 3rem 1rem;
+  }
+
+  .badge {
+    font-size: 0.75rem;
+    padding: 0.4rem 1rem;
+  }
+
+  .section-title {
+    font-size: 1.75rem;
+  }
+
+  .subtitle {
+    font-size: 0.9rem;
+  }
+
+  .resume-column h3 {
+    font-size: 1.1rem;
+  }
+
+  .education-item {
+    padding: 1rem;
+  }
+
+  .education-item h4 {
+    font-size: 0.95rem;
+  }
+
+  .institution {
+    font-size: 0.9rem;
+  }
+
+  .period {
+    font-size: 0.85rem;
+  }
+
+  .description {
+    font-size: 0.85rem;
+  }
+
+  .certification-item {
+    padding: 0.875rem 1.25rem;
+    font-size: 0.9rem;
+  }
+
+  .download-btn {
+    font-size: 0.9rem;
+    padding: 0.75rem 1.25rem;
+  }
+
+  .download-btn span {
+    font-size: 1rem;
+  }
+}
